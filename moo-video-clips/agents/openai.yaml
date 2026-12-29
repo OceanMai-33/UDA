@@ -1,0 +1,4 @@
+interface:
+  display_name: "木爷切片"
+  short_description: "从长视频到可编辑短视频"
+  default_prompt: "用木爷切片 Skill 处理完整视频和逐字稿，先整理原声脚本供我审核。"
